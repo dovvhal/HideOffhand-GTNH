@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.dovhal.hideoffhand.mixins",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MixinBackhandOffhand"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

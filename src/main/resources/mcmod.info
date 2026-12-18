@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "hideoffhand",
+    "name": "Hide Offhand",
+    "description": "Adds a keybind to toggle first-person offhand rendering for Backhand.",
+    "version": "1.0",
+    "mcversion": "1.7.10",
+    "authorList": ["dovhal"]
+  }
+]
